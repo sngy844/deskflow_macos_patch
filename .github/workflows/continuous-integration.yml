@@ -6,7 +6,7 @@ name: Continuous Integration
 
 on:
   push:
-    branches: [master]
+    branches: [master, qemu-compatibility]
     tags:
       - "v*"
   pull_request:
